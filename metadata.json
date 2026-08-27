@@ -1,0 +1,6 @@
+{
+  "name": "BESURA",
+  "description": "Premium music streaming and offline player with native Media3 background playback, playlist management, and search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
